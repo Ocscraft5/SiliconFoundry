@@ -1,0 +1,19 @@
+{
+  "item.siliconfoundry.first": "first",
+  "item.siliconfoundry.memory_ddr1":"DDR1memory",
+  "block.siliconfoundry.test_block_2": "Test Block 2",
+
+
+
+  "itemGroup.siliconfoundry": "Silicon Foundry Tab",
+  "block.siliconfoundry.example_block": "Example Block",
+  "item.siliconfoundry.example_item": "Example Item",
+
+  "siliconfoundry.configuration.title": "Silicon Foundry Configs",
+  "siliconfoundry.configuration.section.siliconfoundry.common.toml": "Silicon Foundry Configs",
+  "siliconfoundry.configuration.section.siliconfoundry.common.toml.title": "Silicon Foundry Configs",
+  "siliconfoundry.configuration.items": "Item List",
+  "siliconfoundry.configuration.logDirtBlock": "Log Dirt Block",
+  "siliconfoundry.configuration.magicNumberIntroduction": "Magic Number Text",
+  "siliconfoundry.configuration.magicNumber": "Magic Number"
+}
