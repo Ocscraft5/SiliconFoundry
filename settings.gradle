@@ -1,0 +1,52 @@
+pluginManagement {
+    repositories {
+        gradlePluginPortal()
+    }
+}
+
+plugins {
+    id 'org.gradle.toolchains.foojay-resolver-convention' version '1.0.0'
+}
+
+// ---------------------------------------------------------------------------------------------
+// NETWORK WORKAROUND -- this machine only, delete this block to go back to the stock behaviour.
+//
+// https://maven.neoforged.net is unreachable from this network (its DNS answers are poisoned with
+// unrelated Facebook/Dropbox addresses, so connections just time out). ModDevGradle hardcodes that
+// URL and registers it on the projects the moment the plugin is applied -- i.e. before build.gradle
+// gets a chance to declare anything. Gradle does NOT fall through to the next repository when that
+// host sends a socket timeout for an artifact request, so the build dies on `:neoFormRuntimeTool` /
+// `:parchmentData` no matter what build.gradle declares.
+//
+// `PREFER_SETTINGS` makes Gradle ignore the repositories the plugin registers on each project and
+// use only the ones listed below. The mirror is the official NeoForged CDN and carries a full copy
+// of the maven (net/neoforged/**, neoform-runtime, the ModDevGradle plugin marker,
+// org/parchmentmc/data/**), plus the third-party artifacts neoform needs (ASM, Mixin, MixinExtras,
+// and Guava's annotation siblings).
+// ---------------------------------------------------------------------------------------------
+dependencyResolutionManagement {
+    repositoriesMode.set(RepositoriesMode.PREFER_SETTINGS)
+    repositories {
+        // Local stand-in for `net.neoforged:minecraft-dependencies:1.21.1`, which exists only on the
+        // unreachable host and is missing from the CDN mirror. The POM in gradle/local-maven lists
+        // exactly the libraries Minecraft 1.21.1 declares in Mojang's version metadata, i.e. the
+        // same set that artifact aggregates. See gradle/local-maven/README.md.
+        maven {
+            name = 'LocalStandIns'
+            url = uri('gradle/local-maven')
+        }
+        maven {
+            name = 'NeoForgedForgeCdn'
+            url = 'https://neoforged.forgecdn.net/releases'
+        }
+        maven {
+            name = 'AliyunCentral'
+            url = 'https://maven.aliyun.com/repository/public'
+        }
+        mavenCentral()
+        maven {
+            name = 'MojangLibraries'
+            url = 'https://libraries.minecraft.net'
+        }
+    }
+}
