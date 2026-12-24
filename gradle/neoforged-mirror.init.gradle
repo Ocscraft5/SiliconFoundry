@@ -1,0 +1,20 @@
+// ============================================================================================
+// SUPERSEDED - DO NOT USE.
+//
+// The project now works without any init script: settings.gradle takes over repository resolution
+// via dependencyResolutionManagement + PREFER_SETTINGS, plus the local stand-in POM in
+// gradle/local-maven. See memory/01-环境与网络实测.md.
+//
+// This file is kept only as an emergency fallback in case that approach ever breaks.
+// To use it, add the mirror to the FRONT of each project's repository list:
+//     gradlew build --init-script gradle/neoforged-mirror.init.gradle
+// (IDEA cannot pass --init-script; you would have to copy this file into
+//  %USERPROFILE%\.gradle\init.d\ for that.)
+// ============================================================================================
+
+gradle.beforeProject { project ->
+    project.repositories.maven { repo ->
+        repo.name = 'NeoForgedForgeCdnPrepend'
+        repo.url = 'https://neoforged.forgecdn.net/releases'
+    }
+}

@@ -1,8 +1,0 @@
-{
-  "parent": "minecraft:block/orientable",
-  "textures": {
-    "front": "siliconfoundry:block/test_block_2_front_on",
-    "side": "siliconfoundry:block/test_block_2_side",
-    "top": "siliconfoundry:block/test_block_2_top"
-  }
-}

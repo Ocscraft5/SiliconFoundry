@@ -27,8 +27,11 @@ public class ModRecipesProvider extends RecipeProvider implements IConditionBuil
                 .pattern("CCC")
                 .pattern("CCC")
                 .define('C',ModItems.CPU8086)
+                // 解锁条件：拿到过 CPU8086 才在配方书里显示。
+                // 1.21.1 里必须有至少一个 unlockedBy，否则 save() → ensureValid() 抛
+                // IllegalStateException: No way of obtaining recipe siliconfoundry:test_block_2
+                .unlockedBy("has_cpu", has(ModItems.CPU8086))
                 .save(recipeOutput);
-                //.unlockedBy("has_cpu", has(ModItems.CPU8086))//解锁配方条件
 
 
     }

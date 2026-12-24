@@ -37,6 +37,7 @@ public class ModDataGenerator {
         generator.addProvider(event.includeClient(), new ModItemModelsProvider(packOutput, existingFileHelper));
         generator.addProvider(event.includeClient(), new ModBlockStatesProvider(packOutput, existingFileHelper));
         generator.addProvider(event.includeClient(), new ModEnUsLangProvider(packOutput));
+        // zh_cn 的翻译已全部搬进 ModZhCnLangProvider，手写的 zh_cn.json 已删除，重新启用
         generator.addProvider(event.includeClient(), new ModZhCnLangProvider(packOutput));
     }
 
