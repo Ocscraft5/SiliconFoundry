@@ -2,6 +2,7 @@ package io.github.ocscraft.siliconfoundry.block;
 
 import io.github.ocscraft.siliconfoundry.SiliconFoundry;
 import io.github.ocscraft.siliconfoundry.item.ModItems;
+import io.github.ocscraft.siliconfoundry.machine.RollingMachineBlock;
 import net.minecraft.world.item.BlockItem;
 import net.minecraft.world.item.Item;
 import net.minecraft.world.level.block.Block;
@@ -103,6 +104,10 @@ public final class ModBlocks {
      */
     public static final DeferredItem<BlockItem> TEST_BLOCK_2_ITEM =
             ITEMS.registerSimpleBlockItem(TestBlock2.ID, TEST_BLOCK_2);
+
+    /** 卷板机（加工机器，见 machine 包）。registerBlocks 会顺带注册它的 BlockItem（名字同为 rolling_machine）。 */
+    public static final DeferredBlock<RollingMachineBlock> ROLLING_MACHINE =
+            registerBlocks("rolling_machine", () -> new RollingMachineBlock(RollingMachineBlock.createProperties()));
 
     /** 工具类，禁止实例化。 */
     private ModBlocks() {}

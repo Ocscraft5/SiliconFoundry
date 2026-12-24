@@ -22,6 +22,15 @@ public class ModBlockStatesProvider extends BlockStateProvider {
     @Override
     protected void registerStatesAndModels() {
         furnaceBlock(ModBlocks.TEST_BLOCK_2.get());
+        rollingMachine(ModBlocks.ROLLING_MACHINE.get());
+    }
+
+    /** 卷板机：直接复用原版熔炉的贴图（furnace_front / furnace_side / furnace_top），不新建贴图。 */
+    private void rollingMachine(Block block) {
+        ModelFile model = models().orientable("rolling_machine",
+                mcLoc("block/furnace_side"), mcLoc("block/furnace_front"), mcLoc("block/furnace_top"));
+        simpleBlock(block, model);
+        simpleBlockItem(block, model);
     }
 
     /**

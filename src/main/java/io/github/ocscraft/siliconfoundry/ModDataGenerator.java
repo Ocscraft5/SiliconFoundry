@@ -29,6 +29,8 @@ public class ModDataGenerator {
         generator.addProvider(event.includeServer(), new LootTableProvider(packOutput, Collections.emptySet(),
                 List.of(new LootTableProvider.SubProviderEntry(ModBlockLootTablesProvider::new, LootContextParamSets.BLOCK)), lookupProvider));
         generator.addProvider(event.includeServer(), new ModRecipesProvider(packOutput, lookupProvider));
+        // 卷板机配方由 ModRecipesProvider 内部调用 ModRollingRecipeProvider.addRecipes 输出
+        //（RecipeProvider#getName 是 final，不能再注册第二个 RecipeProvider）
 
         BlockTagsProvider blockTagsProvider = new ModBlockTagsProvider(packOutput, lookupProvider, existingFileHelper);
         generator.addProvider(event.includeServer(), blockTagsProvider);

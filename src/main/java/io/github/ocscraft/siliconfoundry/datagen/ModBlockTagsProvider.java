@@ -19,9 +19,11 @@ public class ModBlockTagsProvider extends BlockTagsProvider {
     @Override
     protected void addTags(HolderLookup.Provider provider) {
         tag(BlockTags.MINEABLE_WITH_PICKAXE)
-                .add(ModBlocks.TEST_BLOCK_2.get());
+                .add(ModBlocks.TEST_BLOCK_2.get())
+                .add(ModBlocks.ROLLING_MACHINE.get());
         // 原来手写的 data/minecraft/tags/block/needs_stone_tool.json：需要石级及以上镐才掉落/挖得动
         tag(BlockTags.NEEDS_STONE_TOOL)
-                .add(ModBlocks.TEST_BLOCK_2.get());
+                .add(ModBlocks.TEST_BLOCK_2.get())
+                .add(ModBlocks.ROLLING_MACHINE.get());
     }
 }

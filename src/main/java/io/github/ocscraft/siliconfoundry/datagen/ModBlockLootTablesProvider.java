@@ -33,6 +33,7 @@ public class ModBlockLootTablesProvider extends BlockLootSubProvider {
          * 掉落自身
          * */
         dropSelf(ModBlocks.TEST_BLOCK_2.get());
+        dropSelf(ModBlocks.ROLLING_MACHINE.get());
         /**
          * 矿石写法
          单个:

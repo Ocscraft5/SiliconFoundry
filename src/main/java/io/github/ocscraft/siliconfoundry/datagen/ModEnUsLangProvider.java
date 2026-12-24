@@ -22,6 +22,7 @@ public class ModEnUsLangProvider extends LanguageProvider {
         add(ModItems.FIRST.get(), "first");
         add(ModItems.MEMORY_DDR1.get(), "DDR1memory");
         add(ModBlocks.TEST_BLOCK_2.get(), "Test Block 2");
+        add(ModBlocks.ROLLING_MACHINE.get(), "Rolling Machine");
 
         // ---- 创造模式物品栏标题（CreativeModTabs 里 Component.translatable("itemGroup.siliconfoundry")）----
         add("itemGroup.siliconfoundry", "Silicon Foundry Tab");

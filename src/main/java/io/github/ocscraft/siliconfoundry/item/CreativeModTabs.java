@@ -39,6 +39,7 @@ public class CreativeModTabs {
                                 output.accept(ModBlocks.TEST_BLOCK_2_ITEM);
                                 output.accept(ModBlocks.ICE_ETHER_ORE);
                                 output.accept(ModBlocks.TEST_BLOCK_2);
+                                output.accept(ModBlocks.ROLLING_MACHINE);
 
 
                     }

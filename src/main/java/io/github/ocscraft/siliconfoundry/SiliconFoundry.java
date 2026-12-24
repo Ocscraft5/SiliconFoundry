@@ -58,6 +58,11 @@ public class SiliconFoundry {
         // 注册本 mod 的方块 / 方块物品（见 block/ModBlocks.java）
         ModBlocks.register(modEventBus);
 
+        // 卷板机：配方类型 + 序列化器、方块实体类型、菜单类型
+        io.github.ocscraft.siliconfoundry.recipe.ModRecipes.register(modEventBus);
+        io.github.ocscraft.siliconfoundry.machine.ModBlockEntities.register(modEventBus);
+        io.github.ocscraft.siliconfoundry.machine.ModMenus.register(modEventBus);
+
 
 
         // Register ourselves for server and other game events we are interested in.

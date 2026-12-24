@@ -27,6 +27,7 @@ public class ModZhCnLangProvider extends LanguageProvider {
         add(ModItems.IRON_STICK.get(),"铁棒");
         add(ModItems.COPPER_STICK.get(),"铜棒");
         add(ModBlocks.TEST_BLOCK_2.get(), "测试方块2");
+        add(ModBlocks.ROLLING_MACHINE.get(), "卷板机");
 
 
 

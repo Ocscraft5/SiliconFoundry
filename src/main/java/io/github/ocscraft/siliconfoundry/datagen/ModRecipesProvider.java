@@ -33,7 +33,9 @@ public class ModRecipesProvider extends RecipeProvider implements IConditionBuil
                 .unlockedBy("has_cpu", has(ModItems.CPU8086))
                 .save(recipeOutput);
 
-
+        // 卷板机的 4 条加工配方（锭→板、板→棒）。RecipeProvider 的 getName() 是 final，
+        // 不能另起第二个 RecipeProvider（会报 Duplicate provider: Recipes），所以合并在这里。
+        ModRollingRecipeProvider.addRecipes(recipeOutput);
     }
     //多个物品熔炼为一个结果存放的列表
     //public static final List<ItemLike> INGREDIENTS = List.of(ModItems.MEMORY_DDR1,ModItems.DIRT_CAKE)
