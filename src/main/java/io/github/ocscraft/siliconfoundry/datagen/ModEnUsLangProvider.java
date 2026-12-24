@@ -26,9 +26,7 @@ public class ModEnUsLangProvider extends LanguageProvider {
         // ---- 创造模式物品栏标题（CreativeModTabs 里 Component.translatable("itemGroup.siliconfoundry")）----
         add("itemGroup.siliconfoundry", "Silicon Foundry Tab");
 
-        // ---- 遗留：MDK 示例方块/物品的翻译，对应对象已删除，但手写 json 里有，原样保留 ----
-        add("block.siliconfoundry.example_block", "Example Block");
-        add("item.siliconfoundry.example_item", "Example Item");
+
 
         // ---- NeoForge 配置界面的标题/条目（Config.java 里的配置项）----
         add("siliconfoundry.configuration.title", "Silicon Foundry Configs");

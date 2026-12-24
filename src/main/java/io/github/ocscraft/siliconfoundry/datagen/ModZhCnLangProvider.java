@@ -21,7 +21,14 @@ public class ModZhCnLangProvider extends LanguageProvider {
         // ---- 物品 / 方块 ----
         add(ModItems.FIRST.get(), "测试物品1");
         add(ModItems.MEMORY_DDR1.get(), "ddr1内存");
+        add(ModItems.COPPER_PLATE.get(),"铜板");
+        add(ModItems.DIRT_CAKE.get(),"泥巴糕");
+        add(ModItems.IRON_PLATE.get(),"铁板");
+        add(ModItems.IRON_STICK.get(),"铁棒");
+        add(ModItems.COPPER_STICK.get(),"铜棒");
         add(ModBlocks.TEST_BLOCK_2.get(), "测试方块2");
+
+
 
         // 原来 provider 里就有的一条（手写 json 里没有，保留）
         add(ModItems.CPU8086.get(), "CPU8086");
@@ -29,9 +36,6 @@ public class ModZhCnLangProvider extends LanguageProvider {
         // ---- 创造模式物品栏标题 ----
         add("itemGroup.siliconfoundry", "硅铸");
 
-        // ---- 遗留：MDK 示例方块/物品的翻译，对象已删除，原样保留 ----
-        add("block.siliconfoundry.example_block", "Example Block");
-        add("item.siliconfoundry.example_item", "Example Item");
 
         // ---- 配置界面 ----
         add("siliconfoundry.configuration.title", "Silicon Foundry Configs");

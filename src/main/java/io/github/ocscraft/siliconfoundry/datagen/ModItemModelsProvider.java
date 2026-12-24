@@ -23,6 +23,12 @@ public class ModItemModelsProvider extends ItemModelProvider {
         basicItem(ModItems.CPU8086.get());
         basicItem(ModItems.FIRST.get());
         basicItem(ModItems.MEMORY_DDR1.get());
+        basicItem(ModItems.DIRT_CAKE.get());
+        basicItem(ModItems.COPPER_PLATE.get());
+        basicItem(ModItems.COPPER_STICK.get());
+        basicItem(ModItems.IRON_PLATE.get());
+        basicItem(ModItems.IRON_STICK.get());
+
 
         // 方块物品 test_block_2 的模型不在这里生成：
         // 它的 parent 是 siliconfoundry:block/test_block_2，而那个方块模型由

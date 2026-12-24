@@ -31,9 +31,15 @@ public class CreativeModTabs {
                                 output.accept(ModItems.DIRT_CAKE);
                                 output.accept(ModItems.MEMORY_DDR1);
                                 output.accept(ModItems.SOLAR_THERMAL_HEAEXCHANGER);
+                                output.accept(ModItems.COPPER_STICK);
+                                output.accept(ModItems.IRON_PLATE);
+                                output.accept(ModItems.COPPER_PLATE);
+                                output.accept(ModItems.IRON_STICK);
+
                                 output.accept(ModBlocks.TEST_BLOCK_2_ITEM);
                                 output.accept(ModBlocks.ICE_ETHER_ORE);
                                 output.accept(ModBlocks.TEST_BLOCK_2);
+
 
                     }
 //.withTabsBefore(ResourceLocation.read("minecraft",""))
